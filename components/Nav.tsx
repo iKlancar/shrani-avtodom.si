@@ -36,9 +36,9 @@ export default function Nav() {
         </a>
         <nav className="nav__links" aria-label="Glavna navigacija">
           <a className="nav__link" href="#prednosti" onClick={onAnchorClick}>Prednosti</a>
+          <a className="nav__link" href="#galerija" onClick={onAnchorClick}>Galerija</a>
           <a className="nav__link" href="#cenik" onClick={onAnchorClick}>Cenik</a>
           <a className="nav__link" href="#lokacija" onClick={onAnchorClick}>Lokacija</a>
-          <a className="nav__link" href="#galerija" onClick={onAnchorClick}>Galerija</a>
           <a className="nav__link" href="#faq" onClick={onAnchorClick}>FAQ</a>
           <a className="btn btn--primary nav__cta" href="#kontakt" onClick={onAnchorClick}>
             Rezerviraj prostor

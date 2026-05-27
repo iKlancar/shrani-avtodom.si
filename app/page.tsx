@@ -22,15 +22,15 @@ export default function Page() {
             poster="/images/hero-render.png"
             className="hero__video"
           >
-            <source src="/videos/hero.mp4" type="video/mp4" />
-            <source src="/videos/hero.webm" type="video/webm" />
+            <source src="/videos/hero-v2.mp4" type="video/mp4" />
+            <source src="/videos/hero-v2.webm" type="video/webm" />
           </video>
         </div>
         <div className="container hero__inner">
-          <p className="eyebrow hero__eyebrow">Podrečje 60 · Domžale · 1 km do avtoceste</p>
+          <a className="eyebrow hero__eyebrow" href="#lokacija">Podrečje 60 · Domžale · 1 km do avtoceste</a>
           <h1 className="display hero__title">
             Varna hramba<br />
-            avtodomov in <em>prikkolic.</em>
+            <em><b>avtodomov</b></em> in prikolic.
           </h1>
           <p className="hero__sub">
             Ograjeno parkirišče z videonadzorom, neprekinjenim dostopom in električnim priključkom. Vaše vozilo na
@@ -80,22 +80,22 @@ export default function Page() {
           <div className="features__grid">
             <Feature num="01 / Varnost" title={<>Ograja 2.1 metra<br />z nadzorovanim vhodom</>}
               body="Celotno parkirišče je zavarovano z dvigajočo se varnostno ograjo in zapornico s kontrolo dostopa. Vstop imajo izključno najemniki — brez izjem, brez naključnih obiskovalcev."
-              photo="/images/parkirisce-19.jpg" photoAlt="Varnostna ograja in zapornica"
+              photo="/images/parkirisce-19.webp" photoAlt="Varnostna ograja in zapornica"
               icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}><path d="M12 2 4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z" /></svg>}
             />
             <Feature num="02 / Videonadzor" title={<>Stalen videonadzor<br />in osvetljenost</>}
               body="Sodoben videonadzorni sistem pokriva celotno površino dan in noč. Osvetlitev se prilagaja gibanju — vaše vozilo je vidno, varovano in dokumentirano ves čas hrambe."
-              photo="/images/parkirisce-13.jpg" photoAlt="Videonadzorna kamera na strehi"
+              photo="/images/parkirisce-13.webp" photoAlt="Videonadzorna kamera na strehi"
               icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}><rect x="3" y="6" width="14" height="12" rx="1" /><path d="m17 10 4-2v8l-4-2z" /></svg>}
             />
             <Feature num="03 / Dostop" title={<>Neprekinjen dostop<br />vse dni v letu</>}
-              body="Do svojega vozila pridete kadarkoli — ob 6:00 ali sredi noči, brez najav. Zapornico odpirate s svojim mobilnim telefonom. 365 dni v letu, brez izjem."
-              photo="/images/parkirisce-09.jpg" photoAlt="Osvetljen prostor s senzorjem"
+              body="Do svojega vozila pridete kadarkoli — ob 10:00 dopoldan ali sredi noči, brez najav. Zapornico odpirate s svojim mobilnim telefonom. 365 dni v letu, brez izjem."
+              photo="/images/parkirisce-09.webp" photoAlt="Osvetljen prostor s senzorjem"
               icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>}
             />
-            <Feature num="04 / Priključki" title={<>Električni priključek<br />na vsaki parceli</>}
-              body="Po želji izberete parcelo z električnim priključkom. Akumulator ostane poln, hladilnik tih, vozilo pa pripravljeno za odhod. Elektrika se obračuna po dejanski porabi."
-              photo="/images/parkirisce-12.jpg" photoAlt="Električni priključek na zidu"
+            <Feature num="04 / Priključki" title={<>Električni priključek<br />na vsakem parkirnem mestu</>}
+              body="Po želji izberete parkirno mesto z električnim priključkom. Akumulator ostane poln, hladilnik tih, vozilo pa pripravljeno za odhod. Elektrika se obračuna po dejanski porabi."
+              photo="/images/parkirisce-12.webp" photoAlt="Električni priključek na zidu"
               icon={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5}><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" /></svg>}
             />
           </div>
@@ -111,9 +111,9 @@ export default function Page() {
           </div>
           <div className="process__steps">
             <Step num="01 — Stik" title="Pošljete povpraševanje" body="Izpolnite obrazec ali nas pokličete. Povejte tip vozila, dimenzije in želen čas najema." />
-            <Step num="02 — Ponudba" title="Pripravimo ponudbo" body="V 24 urah pošljemo prilagojeno ponudbo z razpoložljivimi parcelami in pogoji najema." />
+            <Step num="02 — Ponudba" title="Pripravimo ponudbo" body="V 24 urah pošljemo prilagojeno ponudbo z razpoložljivimi parkirnimi mesti in pogoji najema." />
             <Step num="03 — Pogodba" title="Podpis na daljavo" body="Pogodbo podpišete elektronsko. Po plačilu prejmete dostopne podatke za mobilno aplikacijo." />
-            <Step num="04 — Prevzem" title="Pripeljete in parkirate" body="Pridete, ko vam ustreza. Vaša parcela je označena. Vozilo je takoj v sistemu nadzora." />
+            <Step num="04 — Prevzem" title="Pripeljete in parkirate" body="Pridete, ko vam ustreza. Vaše parkirno mesto je označeno. Vozilo je takoj v sistemu nadzora." />
           </div>
         </div>
       </section>
@@ -145,7 +145,7 @@ export default function Page() {
               note="Brez električnega priključka · pogodba prekinjena kadarkoli"
               option={{ title: 'Z električnim priključkom', sub: 'elektrika po porabi', price: '70 €', priceSub: '/mes' }}
               features={[
-                ['Označena parcela na ograjenem območju', false],
+                ['Označeno parkirno mesto na ograjenem območju', false],
                 ['Mobilni dostop 24/7', false],
                 ['Videonadzor in osvetljenost', false],
                 ['Enkratna registracija nove stranke: 25 €', 'dim'],
@@ -163,7 +163,7 @@ export default function Page() {
               features={[
                 [<><strong>Dva meseca brezplačno</strong> — plačate 10, dobite 12</>, false],
                 [<><strong>Brez stroška registracije</strong> (prihranek 25 €)</>, false],
-                ['Fiksna parcela za celotno obdobje', false],
+                ['Fiksno parkirno mesto za celotno obdobje', false],
                 ['Mobilni dostop 24/7, videonadzor', false],
               ]}
               cta={{ label: 'Izberi letni najem →', primary: true }}
@@ -180,7 +180,7 @@ export default function Page() {
       <section className="location section-pad" id="lokacija" data-screen-label="06 Lokacija">
         <div className="container">
           <div className="section-head">
-            <h2 className="display section-head__title">Tik ob avtocesti,<br />v zavetju Domžal.</h2>
+            <h2 className="display section-head__title">Tik ob avtocesti,<br />na mirni lokaciji pri Domžalah.</h2>
             <p className="section-head__lede">Strateška lokacija med Ljubljano in Kamnikom — dovolj blizu, da pridete v 15 minutah, dovolj proč, da je vozilo na miru.</p>
           </div>
 
@@ -225,7 +225,7 @@ export default function Page() {
       <section className="cta-banner" data-screen-label="07 CTA">
         <div className="container cta-banner__inner">
           <div>
-            <h2 className="cta-banner__title">Pripravljeni rezervirati parcelo?</h2>
+            <h2 className="cta-banner__title">Pripravljeni rezervirati svoj prostor?</h2>
             <p className="cta-banner__sub">Mesto za vaš avtodom ali prikolico ostane vaše, dokler ga potrebujete. Brez vezav, brez skritih stroškov.</p>
           </div>
           <div className="cta-banner__side">
@@ -248,7 +248,7 @@ export default function Page() {
             <Review initial="T" name="Tanja R." meta="Najemnica · letni z elektriko · Hymer ML-T"
               body="Pred odhodom pridem zvečer, napolnim hladilnik, zjutraj pa vozim. Z mobilnim odklepanjem zapornice je banalno enostavno. Točno, kar potrebujem." />
             <Review initial="P" name="Primož S." meta="Najemnik · mesečni · Knaus Sport prikolica"
-              body="Selil sem se iz drugega parkirišča, ker je bilo nepregledno. Tukaj me je prepričala kombinacija ograje, kamer in tega, da je vsaka parcela označena." />
+              body="Selil sem se iz drugega parkirišča, ker je bilo nepregledno. Tukaj me je prepričala kombinacija ograje, kamer in tega, da je vsako parkirno mesto označeno." />
           </div>
         </div>
       </section>
@@ -296,7 +296,7 @@ export default function Page() {
 
               <div className="contact__hours">
                 <div className="contact__hours-title">Trenutno na voljo</div>
-                <p className="contact__hours-text">Prostih je nekaj parcel za poletno sezono. Letne pogodbe rezerviramo po vrstnem redu prejetih povpraševanj.</p>
+                <p className="contact__hours-text">Prostih je nekaj mest. Letne pogodbe rezerviramo po vrstnem redu prejetih povpraševanj.</p>
               </div>
             </aside>
           </div>

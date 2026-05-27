@@ -17,7 +17,7 @@ const ITEMS: Item[] = [
     q: 'Ali ima parkirišče električne priključke?',
     a: (
       <p>
-        Da. Vsaka označena parcela ima možnost električnega priključka. Najem priključka stane 10 € mesečno dodatno;
+        Da. Vsako označeno parkirno mesto ima možnost električnega priključka. Najem priključka stane 10 € mesečno dodatno;
         električna energija se obračuna po dejanski porabi po veljavnem ceniku.
       </p>
     ),
@@ -35,7 +35,7 @@ const ITEMS: Item[] = [
     q: 'Kako je s priključkom za vodo?',
     a: (
       <p>
-        Vodni priključki trenutno niso na voljo na parceli. Za polnjenje rezervoarjev priporočamo postanek pred
+        Vodni priključki trenutno niso na voljo na parkirnem mestu. Za polnjenje rezervoarjev priporočamo postanek pred
         prihodom oziroma uporabo bližnjih kampov.
       </p>
     ),
@@ -69,7 +69,7 @@ const ITEMS: Item[] = [
     ),
   },
   {
-    q: 'Kako vas dosežem?',
+    q: 'Kako vas lahko kontaktiram?',
     a: (
       <p>
         Najlažje preko obrazca na tej strani — odgovorimo v 24 urah. Lahko nas tudi pokličete ali nam pišete na e-mail
