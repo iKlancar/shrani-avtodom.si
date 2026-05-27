@@ -30,7 +30,7 @@ export default function Page() {
           <p className="eyebrow hero__eyebrow">Podrečje 60 · Domžale · 1 km do avtoceste</p>
           <h1 className="display hero__title">
             Varna hramba<br />
-            avtodomov in <em>prikolic.</em>
+            avtodomov in <em>prikkolic.</em>
           </h1>
           <p className="hero__sub">
             Ograjeno parkirišče z videonadzorom, neprekinjenim dostopom in električnim priključkom. Vaše vozilo na
